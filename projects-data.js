@@ -30,85 +30,71 @@ window.PROJECTS_DATA = [
         ],
         tags: ["#designinterior", "#kitchen", "#white"],
         photographer: "Richard Erik",
-        cover: "images/proiecte/bucatarie1/web/_MG_7270.jpeg",
-        coverThumb: "images/proiecte/bucatarie1/thumbs/_MG_7270.jpeg",
+        cover: "images/proiecte/bucatarie1/_MG_7270.jpeg",
         photos: [
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7270.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7270.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7270.jpeg",
                 alt: "Vedere de ansamblu — bucătărie luminoasă în nuanțe de crem, blaturi cu aspect de marmură și accente aurii",
                 caption: "Vedere de ansamblu — spațiu luminos, cald și echilibrat"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7253.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7253.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7253.jpeg",
                 alt: "Nișa arcuită din zona plitei cu placare cu aspect de marmură și iluminare caldă",
                 caption: "Nișa arcuită din zona plitei — punctul de atracție al bucătăriei"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7244.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7244.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7244.jpeg",
                 alt: "Zona chiuvetei ceramice sub fereastră, cu baterie aurie și aplice elegante",
                 caption: "Zona chiuvetei — lumină naturală și detalii aurii rafinate"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7305.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7305.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7305.jpeg",
                 alt: "Detaliu nișă arcuită cu textură de marmură și iluminare LED integrată",
                 caption: "Armonia dintre liniile arcuite și textura de marmură"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7267.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7267.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7267.jpeg",
                 alt: "Mobilier de bucătărie în nuanțe delicate de crem cu mânere aurii",
                 caption: "Mobilier crem cu fronturi frezate și feronerie aurie"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7261.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7261.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7261.jpeg",
                 alt: "Vitrină înaltă iluminată cu rame negre elegante pentru veselă",
                 caption: "Vitrină iluminată pentru colecția de porțelan",
                 orientation: "portrait"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7274.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7274.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7274.jpeg",
                 alt: "Close-up baterie aurie antichizată și chiuvetă ceramică albă",
                 caption: "Detaliu baterie cu finisaj auriu și chiuvetă ceramică"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7259.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7259.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7259.jpeg",
                 alt: "Insula de bucătărie cu blat aspect marmură și perete cu profile decorative",
                 caption: "Insula centrală și profilele decorative clasice"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7278.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7278.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7278.jpeg",
                 alt: "Aplice de perete cu lumină caldă și accente decorative sculpturale",
                 caption: "Iluminat ambiental cald și accente decorative"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7282.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7282.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7282.jpeg",
                 alt: "Cuptor încorporat și detalii de sertare crem cu mânere aurii",
                 caption: "Integrare funcțională și finisaje impecabile"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7295.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7295.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7295.jpeg",
                 alt: "Organizator din lemn pentru sertar cu tacâmuri aurii",
                 caption: "Eleganță până în cele mai mici detalii interioare"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7299.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7299.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7299.jpeg",
                 alt: "Sertar organizat pentru condimente în recipiente din sticlă etichetate",
                 caption: "Organizare impecabilă și funcționalitate zilnică"
             },
             {
-                src: "images/proiecte/bucatarie1/web/_MG_7317.jpeg",
-                thumb: "images/proiecte/bucatarie1/thumbs/_MG_7317.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7317.jpeg",
                 alt: "Natalia Codrean, designer de interior CN Design, în bucătăria finalizată",
                 caption: "Bucuria unui proiect în care fiecare detaliu se îmbină armonios"
             }
