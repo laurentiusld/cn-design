@@ -30,10 +30,10 @@ window.PROJECTS_DATA = [
         ],
         tags: ["#designinterior", "#kitchen", "#white"],
         photographer: "Richard Erik",
-        cover: "images/proiecte/bucatarie1/_MG_7270.jpeg",
+        cover: "images/proiecte/bucatarie1/_MG_7270.jpg",
         photos: [
             {
-                src: "images/proiecte/bucatarie1/_MG_7270.jpeg",
+                src: "images/proiecte/bucatarie1/_MG_7270.jpg",
                 alt: "Vedere de ansamblu — bucătărie luminoasă în nuanțe de crem, blaturi cu aspect de marmură și accente aurii",
                 caption: "Vedere de ansamblu — spațiu luminos, cald și echilibrat"
             },
